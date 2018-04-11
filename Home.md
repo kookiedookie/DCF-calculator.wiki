@@ -2,7 +2,7 @@ Welcome to the DCF-calculator wiki!
 
 # Method Summary
 
-`Import dcffunctions.py as d`, and call the method as `d.method()`
+`Import dcffunctions as d`, and call the method as `d.method()`
 
 
 Method name|Type|Description
