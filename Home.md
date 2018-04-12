@@ -1,6 +1,6 @@
 Welcome to the DCF-calculator wiki!
 
-# Method Summary
+# Method Summary (in dcffunctions.py library)
 
 `Import dcffunctions as d`, and call the method as `d.method()`
 
@@ -24,7 +24,7 @@ Method name|Type|Description
 
 
 
-# List of Variables  
+# List of Variables (in Company.py object)
 
 Call from **Company** _data_ attribute with `data.['key']`
 
